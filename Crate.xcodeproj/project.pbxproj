@@ -1,0 +1,377 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		634791B42B5C3E0F00A1B2C3 /* CrateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634791A82B5C3E0F00A1B2C3 /* CrateApp.swift */; };
+		634791B52B5C3E0F00A1B2C3 /* Company.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634791AA2B5C3E0F00A1B2C3 /* Company.swift */; };
+		634791B62B5C3E0F00A1B2C3 /* CrateTransaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634791AB2B5C3E0F00A1B2C3 /* CrateTransaction.swift */; };
+		634791B72B5C3E0F00A1B2C3 /* CompanyListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634791AC2B5C3E0F00A1B2C3 /* CompanyListView.swift */; };
+		634791B82B5C3E0F00A1B2C3 /* CompanyDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634791AD2B5C3E0F00A1B2C3 /* CompanyDetailView.swift */; };
+		634791B92B5C3E0F00A1B2C3 /* AddTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634791AE2B5C3E0F00A1B2C3 /* AddTransactionView.swift */; };
+		634791BA2B5C3E0F00A1B2C3 /* AddCompanyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634791AF2B5C3E0F00A1B2C3 /* AddCompanyView.swift */; };
+		634791BB2B5C3E0F00A1B2C3 /* CrateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 634791B02B5C3E0F00A1B2C3 /* CrateStore.swift */; };
+		634791BC2B5C3E0F00A1B2C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 634791B12B5C3E0F00A1B2C3 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		634791A82B5C3E0F00A1B2C3 /* CrateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrateApp.swift; sourceTree = "<group>"; };
+		634791AA2B5C3E0F00A1B2C3 /* Company.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Company.swift; sourceTree = "<group>"; };
+		634791AB2B5C3E0F00A1B2C3 /* CrateTransaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrateTransaction.swift; sourceTree = "<group>"; };
+		634791AC2B5C3E0F00A1B2C3 /* CompanyListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyListView.swift; sourceTree = "<group>"; };
+		634791AD2B5C3E0F00A1B2C3 /* CompanyDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanyDetailView.swift; sourceTree = "<group>"; };
+		634791AE2B5C3E0F00A1B2C3 /* AddTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionView.swift; sourceTree = "<group>"; };
+		634791AF2B5C3E0F00A1B2C3 /* AddCompanyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddCompanyView.swift; sourceTree = "<group>"; };
+		634791B02B5C3E0F00A1B2C3 /* CrateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrateStore.swift; sourceTree = "<group>"; };
+		634791B12B5C3E0F00A1B2C3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		634791B22B5C3E0F00A1B2C3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		634791B32B5C3E0F00A1B2C3 /* Crate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Crate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		634791C52B5C3E0F00A1B2C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		634791BD2B5C3E0F00A1B2C3 = {
+			isa = PBXGroup;
+			children = (
+				634791BF2B5C3E0F00A1B2C3 /* Crate */,
+				634791BE2B5C3E0F00A1B2C3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		634791BE2B5C3E0F00A1B2C3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				634791B32B5C3E0F00A1B2C3 /* Crate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		634791BF2B5C3E0F00A1B2C3 /* Crate */ = {
+			isa = PBXGroup;
+			children = (
+				634791A82B5C3E0F00A1B2C3 /* CrateApp.swift */,
+				634791C02B5C3E0F00A1B2C3 /* Models */,
+				634791C22B5C3E0F00A1B2C3 /* ViewModels */,
+				634791C12B5C3E0F00A1B2C3 /* Views */,
+				634791B12B5C3E0F00A1B2C3 /* Assets.xcassets */,
+				634791B22B5C3E0F00A1B2C3 /* Info.plist */,
+			);
+			path = Crate;
+			sourceTree = "<group>";
+		};
+		634791C02B5C3E0F00A1B2C3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				634791AA2B5C3E0F00A1B2C3 /* Company.swift */,
+				634791AB2B5C3E0F00A1B2C3 /* CrateTransaction.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		634791C12B5C3E0F00A1B2C3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				634791AC2B5C3E0F00A1B2C3 /* CompanyListView.swift */,
+				634791AD2B5C3E0F00A1B2C3 /* CompanyDetailView.swift */,
+				634791AE2B5C3E0F00A1B2C3 /* AddTransactionView.swift */,
+				634791AF2B5C3E0F00A1B2C3 /* AddCompanyView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		634791C22B5C3E0F00A1B2C3 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				634791B02B5C3E0F00A1B2C3 /* CrateStore.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		634791C62B5C3E0F00A1B2C3 /* Crate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 634791CC2B5C3E0F00A1B2C3 /* Build configuration list for PBXNativeTarget "Crate" */;
+			buildPhases = (
+				634791C32B5C3E0F00A1B2C3 /* Sources */,
+				634791C52B5C3E0F00A1B2C3 /* Frameworks */,
+				634791C42B5C3E0F00A1B2C3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Crate;
+			productName = Crate;
+			productReference = 634791B32B5C3E0F00A1B2C3 /* Crate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		634791A72B5C3E0F00A1B2C3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					634791C62B5C3E0F00A1B2C3 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 634791CB2B5C3E0F00A1B2C3 /* Build configuration list for PBXProject "Crate" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 634791BD2B5C3E0F00A1B2C3;
+			productRefGroup = 634791BE2B5C3E0F00A1B2C3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				634791C62B5C3E0F00A1B2C3 /* Crate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		634791C42B5C3E0F00A1B2C3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				634791BC2B5C3E0F00A1B2C3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		634791C32B5C3E0F00A1B2C3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				634791B42B5C3E0F00A1B2C3 /* CrateApp.swift in Sources */,
+				634791B52B5C3E0F00A1B2C3 /* Company.swift in Sources */,
+				634791B62B5C3E0F00A1B2C3 /* CrateTransaction.swift in Sources */,
+				634791B72B5C3E0F00A1B2C3 /* CompanyListView.swift in Sources */,
+				634791B82B5C3E0F00A1B2C3 /* CompanyDetailView.swift in Sources */,
+				634791B92B5C3E0F00A1B2C3 /* AddTransactionView.swift in Sources */,
+				634791BA2B5C3E0F00A1B2C3 /* AddCompanyView.swift in Sources */,
+				634791BB2B5C3E0F00A1B2C3 /* CrateStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		634791C72B5C3E0F00A1B2C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		634791C82B5C3E0F00A1B2C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		634791C92B5C3E0F00A1B2C3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Crate/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cratetracker.Crate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		634791CA2B5C3E0F00A1B2C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Crate/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cratetracker.Crate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		634791CB2B5C3E0F00A1B2C3 /* Build configuration list for PBXProject "Crate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634791C72B5C3E0F00A1B2C3 /* Debug */,
+				634791C82B5C3E0F00A1B2C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		634791CC2B5C3E0F00A1B2C3 /* Build configuration list for PBXNativeTarget "Crate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				634791C92B5C3E0F00A1B2C3 /* Debug */,
+				634791CA2B5C3E0F00A1B2C3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 634791A72B5C3E0F00A1B2C3 /* Project object */;
+}
