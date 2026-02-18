@@ -1,0 +1,29 @@
+# Xcode
+.DS_Store
+*.xcuserstate
+*.xcworkspace
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Swift Package Manager
+.build/
+
+# Build generated
+.Build/Release/
+*.app
+*.app.dSYM
+
+# User-specific files
+*.swp
+*.swo
+*.pbd
+*.pid
